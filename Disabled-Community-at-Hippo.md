@@ -1,4 +1,4 @@
-[Back to index](../index)
+[Back to index](./index)
 
 # Disabled Community at Hippo
 
