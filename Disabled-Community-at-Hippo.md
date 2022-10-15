@@ -14,6 +14,13 @@ To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com
 ### I'm an ally, how can I help?
 We'll share anything we need help actioning when they come up.
 
+Learn more about about disability and the disabled community:
+- [How to talk about Disabled people](https://www.scope.org.uk/campaigns/end-the-awkward/#talking-about-disability)
+- [How many Disabled people are there?](https://www.scope.org.uk/media/disability-facts-figures)
+- [What rights do Disabled People have?](https://www.gov.uk/rights-disabled-person)
+- [Timeline of UK Disabled Political organising](https://www.inclusionlondon.org.uk/campaigns-and-policy/comment-and-media/celebrating-our-history/)
+- [Understanding the Social Model of Disability](https://www.scope.org.uk/about-us/social-model-of-disability)
+
 ## Resources
 
 - [How to refer to the Disabled community at Hippo](./How-to-refer-to-the-Disabled-community-at-Hippo)
