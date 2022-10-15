@@ -11,7 +11,7 @@ Use:
 "People who are chronically ill, disabled, D/deaf, neurodivergent or have a mental health condition."
 
 - Chronically ill refers to people with long term illness, so things like: Chronic fatigue (ME/CFS), Long COVID, Diabetes, Cancer.
-- D/deaf refers to inclusion of Hard of Hearing people and the Deaf community.
+- D/deaf refers to inclusion of Hard of Hearing people and the [Deaf community](https://www.nad.org/resources/american-sign-language/community-and-culture-frequently-asked-questions/).
 - Mental health condition refers to things like: Depression, Anxiety.
 - Neurodivergent refers to things like: ADHD, Autism, Tourettes etc.
 
