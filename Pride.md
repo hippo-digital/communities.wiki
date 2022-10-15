@@ -3,5 +3,5 @@
 
 A space for all things LGBTQ+ and allies.
 
-[Join the #pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA)
-
+## How to join
+You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
