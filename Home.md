@@ -1,4 +1,4 @@
-Place for communities at Hippo to talk about who they're for and what they're about.
+You can join different communities at Hippo and meet other people like you.
 
 ## Communities
 
