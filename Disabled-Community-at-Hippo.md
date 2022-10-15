@@ -4,4 +4,4 @@ Includes people who are chronically ill, disabled, D/deaf, neurodivergent or hav
 
 We focus on life experience, no diagnosis needed.
 
-## [How to refer to the Disabled community at Hippo](How-to-refer-to-the-Disabled-community-at-Hippo)
+## [How to refer to the Disabled community at Hippo](./How-to-refer-to-the-Disabled-community-at-Hippo)
