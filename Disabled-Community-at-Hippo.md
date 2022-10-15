@@ -18,7 +18,7 @@ Learn more about Disability and the Disabled community:
 - [How to talk about Disabled people](https://www.scope.org.uk/campaigns/end-the-awkward/#talking-about-disability)
 - [How many Disabled people are there?](https://www.scope.org.uk/media/disability-facts-figures)
 - [What rights do Disabled People have?](https://www.gov.uk/rights-disabled-person)
-- [Timeline of UK Disabled Political organising](https://www.inclusionlondon.org.uk/campaigns-and-policy/comment-and-media/celebrating-our-history/)
+- [Timeline of UK Disabled Peoples organising](https://www.inclusionlondon.org.uk/campaigns-and-policy/comment-and-media/celebrating-our-history/)
 - [Understanding the Social Model of Disability](https://www.scope.org.uk/about-us/social-model-of-disability)
 
 ## Resources
