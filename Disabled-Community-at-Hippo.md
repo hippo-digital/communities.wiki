@@ -1,4 +1,5 @@
-Some text, just testing.
+Space for disabled Hippos to support each other and chat.
 
-- A bullet list
-- Is fun
+Includes people who are chronically ill, disabled, D/deaf, neurodivergent or have a mental health condition.
+
+We focus on life experience, no diagnosis needed.
