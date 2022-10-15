@@ -9,5 +9,3 @@ You can join different communities at Hippo and meet other people like you.
 
 ### [Disabled Community](./Disabled-Community-at-Hippo)
 ### [Pride](./Pride)
-
-<!-- Comment test -->
