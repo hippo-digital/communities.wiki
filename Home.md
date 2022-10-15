@@ -2,5 +2,5 @@ Place for communities at Hippo to talk about who they're for and what they're ab
 
 ## Communities
 
-- ### [Disabled Community at Hippo](./Disabled-Community-at-Hippo)
+- ### [Disabled Community](./Disabled-Community-at-Hippo)
 - ### [Pride](./Pride)
