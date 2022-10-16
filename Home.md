@@ -1,5 +1,3 @@
-You can join different communities at Hippo and meet other people like you.
-
 <!---
 layout: home.html
 communities:
@@ -14,3 +12,4 @@ communities:
         color: black
         image: https://user-images.githubusercontent.com/2445413/196036443-2c658ef3-089d-4954-927c-314aeb1114ad.svg
 --->
+You can join different communities at Hippo and meet other people like you.
