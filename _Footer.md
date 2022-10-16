@@ -1,1 +1,1 @@
-## [Edit the Home file to add a new community](./Home/_edit#gollum-editor-body)
+## [Add a new community](/tree/main/_data/communities.yaml)
