@@ -4,10 +4,10 @@ communities:
     disabled-community:
         path: Disabled-Community-at-Hippo
         text: Disabled Community
-        logo: https://user-images.githubusercontent.com/2445413/196011504-7440706d-bc3c-4d51-84bc-dd2a6e9622f2.png
+        image: https://user-images.githubusercontent.com/2445413/196029122-6f8f0007-fb51-4c55-a923-fb5085e40db0.svg
     pride:
         path: Pride
         text: Pride
-        logo: 🏳️‍🌈
 --->
 You can join different communities at Hippo and meet other people like you.
+![disabled-pride-flag]()
