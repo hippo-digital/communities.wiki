@@ -4,7 +4,7 @@ communities:
     disabled-community:
         path: Disabled-Community-at-Hippo
         text: Disabled Community
-        color: #585858
+        color: "#585858"
         image: https://user-images.githubusercontent.com/2445413/196029122-6f8f0007-fb51-4c55-a923-fb5085e40db0.svg
     pride:
         path: Pride
