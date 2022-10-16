@@ -1,4 +1,4 @@
-<!---
+```yaml
 layout: home.html
 communities:
     disabled-community:
@@ -9,5 +9,5 @@ communities:
         path: Pride
         text: Pride
         logo: 🏳️‍🌈
---->
+```
 You can join different communities at Hippo and meet other people like you.
