@@ -1,3 +1,10 @@
+<!---
+tags: community
+label: Disabled Community
+backgroundColor: #585858
+color: #e9e9e9
+image: ../assets/communities/disabled-pride-flag.svg
+--->
 Space for disabled Hippos to support each other and chat.
 
 Includes people who are chronically ill, disabled, D/deaf, neurodivergent or have a mental health condition.
