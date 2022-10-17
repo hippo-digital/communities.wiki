@@ -8,4 +8,4 @@
 - [Green Hippos](./Green-Hippos)
 
 ## How to guides
-- [make a new community](How-to-make-a-new-community)
+- [add your community](How-to-add-your-community)
