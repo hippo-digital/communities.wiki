@@ -1,3 +1,6 @@
+<!---
+parentPage: Pride
+--->
 Key dates including pride celebrations and protests in addition to historic LGBTQ+ dates.
 
 ## Pride celebrations and protests
