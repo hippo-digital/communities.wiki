@@ -13,7 +13,7 @@ This community is new so things may change. We would love your input! Our curren
 4. talk to the Hippo board about getting LGBTQ+ input to Hippo business direction
 5. look into queer networks to join
 6. creating a supporting and safe space for LGBTQ+ people
-7. share our experience, knowledge and hopes outside the group to Hippo more widely
+7. share our experience, knowledge and hopes outside the community to Hippo more widely
 
 ## How to join
 You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
