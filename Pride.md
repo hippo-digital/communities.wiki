@@ -1,9 +1,9 @@
-<!--
+<!---
 tags: community
 backgroundColor: "black"
 color: "white"
 image: "../assets/communities/pride-flag.svg"
--->
+--->
 A space for LGBTQ+ Hippos and allies.
 
 This group is new so things may change. We would love your input! Our current priorities are:
