@@ -1,4 +1,4 @@
-# First of all, welcome to Green Hippos!
+### First of all, welcome to Green Hippos!
 
 We started "Green Hippos" with the aim of building a community that will encourage Hippo to become more sustainable.
 
