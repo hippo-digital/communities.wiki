@@ -1,5 +1,6 @@
 ## How to guides
-- [add your community](How-to-add-your-community)
+- [How to add your community](./How-to-add-your-community)
+- [How to add a nested community page](./How to add a nested community page)
 
 ## Pages
 
