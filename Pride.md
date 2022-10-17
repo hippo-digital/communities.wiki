@@ -13,7 +13,7 @@ This group is new so things may change. We would love your input! Our current pr
 You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
 
 ## Key dates
-Our key dates page contains information about:
+Our [key dates page](/key-dates) contains information about:
 * pride celebration and protest dates
 * historic LGBTQ+ dates
 
