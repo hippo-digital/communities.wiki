@@ -6,8 +6,8 @@ image: "../assets/communities/pride-flag.svg"
 --->
 A space for LGBTQ+ Hippos and allies.
 
-This group is new so things may change. We would love your input! Our current priorities are:
-1. set group ground rules
+This community is new so things may change. We would love your input! Our current priorities are:
+1. set ground rules
 2. support a HR policy review (policies, training and documentation to ensure LGBTQ+ inclusivity)
 3. add the pride Slack channel to onboarding slides/materials
 4. talk to the Hippo board about getting LGBTQ+ input to Hippo business direction
