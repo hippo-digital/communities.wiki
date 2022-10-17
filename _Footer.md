@@ -1,1 +1,1 @@
-## [Add a new community](../tree/main/_data/communities.js)
+### [Add a new community](../tree/main/_data/communities.js)
