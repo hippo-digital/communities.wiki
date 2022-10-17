@@ -1,3 +1,6 @@
+## How to guides
+- [add your community](How-to-add-your-community)
+
 ## Pages
 
 - [Home](./Home)
@@ -6,6 +9,3 @@
 - [Pride](./Pride)
     - [Key Pride dates](./Key-Pride-dates)
 - [Green Hippos](./Green-Hippos)
-
-## How to guides
-- [add your community](How-to-add-your-community)
