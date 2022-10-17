@@ -1,4 +1,12 @@
-Stuff about us here
+# First of all, welcome!
 
-# How to join
-Tell em how to join
+We started "Green Hippos" with the aim of building a community that will encourage Hippo to become more sustainable.
+
+## How to join
+
+* Add yourself to our [Slack channel](https://hippo-digital.slack.com/archives/C02UG7THF34)
+* Have a browse of the [Miro](https://miro.com/app/board/uXjVOUXIUk4=/?share_link_id=923330207754) for resources, green news and some workshops we've done
+* Browse the [Trello board](https://trello.com/invite/b/JGonBPEU/9300d3f0dc2f00949ae58e650e29dc8e/green-hippos)
+* Read up on resources on the [Google drive](https://drive.google.com/drive/folders/0ABgHe_YDdPAfUk9PVA)
+* Join our meet ups (once a month)
+* If you want to get involved even more, let us know!
