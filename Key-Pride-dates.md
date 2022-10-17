@@ -1,6 +1,4 @@
-Our key dates page contains information about:
-* pride celebration and protest dates
-* historic LGBTQ+ dates
+Key dates including pride celebrations and protests in addition to historic LGBTQ+ dates.
 
 ## Pride celebrations and protests
 * [Leeds Pride](http://www.leedspride.com/): 7th August 2022 (2023 dates to be confirmed later)
