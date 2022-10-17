@@ -6,7 +6,8 @@ You can join different communities at Hippo and meet other people like you.
 <!--
 
 Looking to add a community?
-Edit this file:
-https://github.com/hippo-digital/communities/blob/main/_data/communities.js
+Try: https://github.com/hippo-digital/communities/wiki/How-to-add-your-community
 
 -->
+
+<!--- {{ content }} --->
