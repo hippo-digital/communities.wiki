@@ -16,7 +16,13 @@ We have a private Slack channel so people can feel comfortable sharing their exp
 
 To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
 
-### I'm an ally, how can I help?
+## Resources
+
+- [How to refer to the Disabled community at Hippo](./How-to-refer-to-the-Disabled-community-at-Hippo)
+- [Disabled community at Hippo trello board](https://trello.com/invite/b/LwzRvqtF/9fdcb9565845410bede83476d0047f8b/disabled-commmunity-at-hippo)
+- [Google Slides plug for the community](https://docs.google.com/presentation/d/1LEYqIhcO-W7QiT68O4B5j4v2KcUvEDVH6OSiOE4QOqc)
+
+## I'm an ally, how can I help?
 We'll share anything we need help actioning when they come up.
 
 Learn more about Disability and the Disabled community:
@@ -25,7 +31,3 @@ Learn more about Disability and the Disabled community:
 - [What rights do Disabled People have?](https://www.gov.uk/rights-disabled-person)
 - [Timeline of UK Disabled Peoples organising](https://www.inclusionlondon.org.uk/campaigns-and-policy/comment-and-media/celebrating-our-history/)
 - [Understanding the Social Model of Disability](https://www.scope.org.uk/about-us/social-model-of-disability)
-
-## Resources
-
-- [How to refer to the Disabled community at Hippo](./How-to-refer-to-the-Disabled-community-at-Hippo)
