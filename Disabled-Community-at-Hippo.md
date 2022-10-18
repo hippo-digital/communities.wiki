@@ -1,7 +1,7 @@
 <!---
 tags: community
 label: Disabled Community
-backgroundColor: "#585858"
+backgroundColor: "#484848"
 color: "#e9e9e9"
 image: "../assets/communities/disabled-pride-flag.svg"
 --->
