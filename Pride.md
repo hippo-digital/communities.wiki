@@ -8,15 +8,21 @@ A space for LGBTQ+ Hippos and allies.
 
 This community is new so things may change. We would love your input! Our current priorities are:
 1. set ground rules
-2. support a HR policy review (policies, training and documentation to ensure LGBTQ+ inclusivity)
+2. support an HR policy review (policies, training and documentation to ensure LGBTQ+ inclusivity)
 3. add the pride Slack channel to onboarding slides/materials
-4. talk to the Hippo board about getting LGBTQ+ input to Hippo business direction
+4. talk to the Hippo board about getting LGBTQ+ input on Hippo business direction
 5. look into queer networks to join
-6. creating a supporting and safe space for LGBTQ+ people
+6. creating a supportive and safe space for LGBTQ+ people
 7. share our experience, knowledge and hopes outside the community to Hippo more widely
 
 ## How to join
 You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
+
+## I'm an ally, how can I help?
+An ally is a person who confronts heterosexism, sexism, homophobia, biphobia, transphobia and heterosexual privilege in themselves and others out of concern for the well-being of LGBTQ+ people. As an ally, you can:
+* join the Pride Slack channel to keep updated on key events and experiences
+* call out discriminatory language and behaviour, to Hippo leadership
+* offer your advice and time to LGBTQ+ colleagues if they need support
 
 ## Key dates
 Our [key dates page](./Key-Pride-dates) contains information about:
