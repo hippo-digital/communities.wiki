@@ -20,8 +20,8 @@ You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archi
 
 ## I'm an ally, how can I help?
 An ally is a person who confronts heterosexism, sexism, homophobia, biphobia, transphobia and heterosexual privilege in themselves and others out of concern for the well-being of LGBTQ+ people. As an ally, you can:
-* join the Pride Slack channel to keep updated on key events and experiences
-* call out discriminatory language and behaviour, to Hippo leadership
+* join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA) to keep updated on key events and experiences
+* call out discriminatory language and behaviour to Hippo leadership
 * offer your advice and time to LGBTQ+ colleagues if they need support
 
 ## Key dates
