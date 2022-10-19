@@ -1,7 +1,7 @@
 <!---
 parentPage: Pride
 --->
-Key dates including pride celebrations and protests in addition to historic LGBTQ+ dates.
+Key dates include pride celebrations and protests in addition to noteworthy and historic LGBTQ+ dates.
 
 ## Pride celebrations and protests
 * [Leeds Pride](http://www.leedspride.com/): 7th August 2022 (2023 dates to be confirmed later)
@@ -10,5 +10,6 @@ Key dates including pride celebrations and protests in addition to historic LGBT
 * [Birmingham Pride](https://birminghampride.com/): 27th and 28th May 2023
 * [Coventry Pride](https://coventrypride.org.uk/): public meeting 1st November 2022
 
-## Historic LGBTQ+ dates
+## Noteworthy and historic LGBTQ+ dates
+* [International Pronouns Day](https://pronounsday.org/): 19th October 2022 (yearly on the 3rd Wednesday of October)
 * [National Coming Out Day](https://en.wikipedia.org/wiki/National_Coming_Out_Day): 11th October
