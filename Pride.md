@@ -27,7 +27,7 @@ An ally is a person who confronts heterosexism, sexism, homophobia, biphobia, tr
 ## Key dates
 Our [key dates page](./Key-Pride-dates) contains information about:
 * pride celebration and protest dates
-* historic LGBTQ+ dates
+* noteworthy and historic LGBTQ+ dates
 
 ## Resources
 * [Stonewall's 2022 Rainbow Britain report](https://www.stonewall.org.uk/resources/rainbow-britain-report-2022) gives an insight into how attitudes are changing in the UK towards LGBTQ+ people
