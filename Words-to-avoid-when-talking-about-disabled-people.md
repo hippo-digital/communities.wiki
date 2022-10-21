@@ -11,7 +11,7 @@ There is no right way for people to identify with their disability or impairment
 ## List of words to avoid with alternatives
 
 | Dont say | Try instead | Why? |
-| - | - |
+| - | - | - |
 | Cripple / Crippled | Motor impaired person or more specific | Slur |
 | The disabled | Disabled people or people with disabilities | This phrasing others disabled people |
 | Retarded | Intellectually disabled person or person with a learning disability | Slur |
@@ -23,7 +23,7 @@ There is no right way for people to identify with their disability or impairment
 When using words to criticise something try to aim to be specifics and avoid generalisations that implicate disabled people.
 
 | Instead of saying | Try instead | Why? |
-| - | - |
+| - | - | - |
 | Insane, Mad, Mental | Wild | Mental illness is not a moral failing and you can be mental and not a bad person |
 | Stupid | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point |
 | OCD | I'm fixated on X | OCD is a serious mental health condition |
