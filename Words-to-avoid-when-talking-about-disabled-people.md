@@ -8,7 +8,7 @@ If you're talking about a broad group group use 'disabled people' or 'people wit
 
 There is no right way for people to identify with their disability or impairment, however there are some terms that are broadly agreed to be insensitive or even offensive with better alternatives.
 
-## List of words to avoid with alternatives
+## Words to avoid when identifying a disabled person
 
 | Dont say | Try instead | Why? |
 | - | - | - |
@@ -18,9 +18,11 @@ There is no right way for people to identify with their disability or impairment
 | Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
 | Spaz / Spastic | Cerebral palsy or more specific | Slur |
 
-## Words in common language
+## Words to avoid in everyday language
 
 When using words to criticise something try to aim to be specifics and avoid generalisations that implicate disabled people.
+
+Not all these words are offensive to all disabled people, so don't worry about being perfect, but by thinking about this over time can help be more intentional in how we describe negative things.
 
 | Instead of saying | Try instead | Why? |
 | - | - | - |
