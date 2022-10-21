@@ -6,9 +6,9 @@ If you're talking about an individual, ask them "How do you refer to your disabi
 
 If you're talking about a broad group group use 'disabled people' or 'people with disabilities'.
 
-There is no right way for people to identify with their disability or impairment, however there are some terms that are broadly agreed to be insensitive or even offensive with better alternatives.
-
 ## Words to avoid when identifying a disabled person
+
+There is no right way for people to identify with their disability or impairment, however there are some terms that are broadly agreed to be insensitive or even offensive with better alternatives.
 
 | Dont say | Try instead | Why? |
 | - | - | - |
