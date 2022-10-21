@@ -1,0 +1,33 @@
+<!---
+parentPage: Disabled-Community-at-Hippo
+--->
+
+If you're talking about an individual, ask them "How do you like to refer to your disability or impairment?".
+
+If you're talking about a broad group group use 'disabled people' or 'people with disabilities'.
+
+There is no right way for people to identify with their disability or impairment, however there are some terms that are broadly agreed to be insensitive or even offensive with better alternatives.
+
+## List of words to avoid with alternatives
+
+| Dont say | Try instead | Why? |
+| - | - |
+| Cripple / Crippled | Motor impaired person or more specific | Slur |
+| The disabled | Disabled people or people with disabilities | This phrasing others disabled people |
+| Retarded | Intellectually disabled person or person with a learning disability | Slur |
+| Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
+| Spaz / Spastic | Cerebral palsy or more specific | Slur |
+
+## Words in common language
+
+When using words to criticise something try to aim to be specifics and avoid generalisations that implicate disabled people.
+
+| Instead of saying | Try instead | Why? |
+| - | - |
+| Insane, Mad, Mental | Wild | Mental illness is not a moral failing and you can be mental and not a bad person |
+| Stupid | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point |
+| OCD | I'm fixated on X | OCD is a serious mental health condition |
+| Triggered | [Something here] | Triggers are related to serious mental health conditions |
+
+
+> Note that some but not all of these words may be used by disabled people themselves as part of reclaiming them for example 'Crip' is used amongst many disabled people. If you are not from these identities then avoid them.
