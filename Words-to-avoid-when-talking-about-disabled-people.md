@@ -30,4 +30,5 @@ When using words to criticise something try to aim to be specifics and avoid gen
 | Triggered | [Something here] | Triggers are related to serious mental health conditions |
 
 
-> Note that some but not all of these words may be used by disabled people themselves as part of reclaiming them for example 'Crip' is used amongst many disabled people. If you are not from these identities then avoid them.
+Some of these words may be used by disabled people which is an example of them reclaiming slurs, in a similar way that 'queer' has been reclaimed by the LGBT+ community.
+For example,'Crip' is used amongst many disabled people. If you are not from these communities then avoid them even if they're used by the person themselves.
