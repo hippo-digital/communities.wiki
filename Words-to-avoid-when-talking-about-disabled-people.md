@@ -34,6 +34,8 @@ Avoid words that reference disabled people when it is unrelated to your point.
 
 ## Disabled community reclaiming words
 
-Some of these words may be used by disabled people which is an example of them reclaiming power, in a similar way that 'queer' has been reclaimed by the LGBT+ community.
+Some disabled people may use these words to describe themselves.
 
-For example, 'Crip' is used amongst many disabled people. If you are not from these communities then avoid them even if they're used by the person themselves.
+For example, 'Crip' is used amongst many disabled people, similar to how 'queer' has been reclaimed by the LGBT+ community.
+
+If you are not from these communities then avoid them even if they're used by the person themselves.
