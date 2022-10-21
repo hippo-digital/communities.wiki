@@ -2,7 +2,7 @@
 parentPage: Disabled-Community-at-Hippo
 --->
 
-If you're talking about an individual, ask them "How do you like to refer to your disability or impairment?".
+If you're talking about an individual, ask them "How do you refer to your disability or impairment?".
 
 If you're talking about a broad group group use 'disabled people' or 'people with disabilities'.
 
