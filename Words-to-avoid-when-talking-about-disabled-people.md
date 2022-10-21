@@ -6,7 +6,7 @@ If you're talking about an individual, ask them "How do you refer to your disabi
 
 If you're talking about a broad group use 'disabled people' or 'people with disabilities'.
 
-## Words to avoid when identifying a disabled person
+## When identifying a disabled person
 
 There is no right way for people to identify with their disability or impairment, however there are some terms that are broadly agreed to be insensitive or even offensive with better alternatives.
 
@@ -19,7 +19,7 @@ There is no right way for people to identify with their disability or impairment
 | Spaz / Spastic | Person with cerebral palsy or more specific | It has become a slur |
 | Aspergers | Autistic person | Aspergers has controversial roots and creates a hierarchy of 'good' and 'bad' autistic people. |
 
-## Words to avoid in everyday language
+## In everyday language
 
 When using words to criticise something try to aim to be specific and avoid generalisations that implicate disabled people.
 
