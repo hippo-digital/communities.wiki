@@ -25,7 +25,7 @@ When using words to criticise something try to aim to be specifics and avoid gen
 
 Not all these words are offensive to all disabled people, so don't worry about being perfect, but by thinking about this over time can help be more intentional in how we describe negative things.
 
-| Instead of saying | Try instead | Why? |
+| Instead&nbsp;of&nbsp;saying | Try instead | Why? |
 | - | - | - |
 | Insane, Mad, Mental | Wild | Mental illness is not a moral failing and you can be mentally ill and not a bad person |
 | Stupid, Idiot | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point. |
