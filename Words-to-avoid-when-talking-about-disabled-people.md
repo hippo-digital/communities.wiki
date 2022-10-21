@@ -2,13 +2,13 @@
 parentPage: Disabled-Community-at-Hippo
 --->
 
-If you're talking about an individual, ask them "How do you refer to your disability or impairment?".
+When talking about an individual, ask them "How do you refer to your disability or impairment?".
 
-If you're talking about a broad group use 'disabled people' or 'people with disabilities'.
+When talking about a broad group use 'disabled people' or 'people with disabilities'.
 
 ## When identifying a disabled person
 
-There is no right way for people to identify with their disability or impairment, however there are some terms that are broadly agreed to be insensitive or even offensive with better alternatives.
+There is no right way for people to identify with their disability or impairment, however some terms are insensitive or offensive.
 
 | Dont say | Try instead | Why? |
 | - | - | - |
@@ -21,9 +21,9 @@ There is no right way for people to identify with their disability or impairment
 
 ## In everyday language
 
-When using words to criticise something try to aim to be specific and avoid generalisations that implicate disabled people.
+Not all disabled people find these words offensive, so don't worry about being perfect, instead focus on improving over time.
 
-Not all these words are offensive to all disabled people, so don't worry about being perfect, but by thinking about this over time can help be more intentional in how we describe negative things.
+Avoid words that reference disabled people when it is unrelated to your point.
 
 | Instead&nbsp;of&nbsp;saying | Try instead | Why? |
 | - | - | - |
