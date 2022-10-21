@@ -4,7 +4,7 @@ parentPage: Disabled-Community-at-Hippo
 
 If you're talking about an individual, ask them "How do you refer to your disability or impairment?".
 
-If you're talking about a broad group group use 'disabled people' or 'people with disabilities'.
+If you're talking about a broad group use 'disabled people' or 'people with disabilities'.
 
 ## Words to avoid when identifying a disabled person
 
@@ -21,7 +21,7 @@ There is no right way for people to identify with their disability or impairment
 
 ## Words to avoid in everyday language
 
-When using words to criticise something try to aim to be specifics and avoid generalisations that implicate disabled people.
+When using words to criticise something try to aim to be specific and avoid generalisations that implicate disabled people.
 
 Not all these words are offensive to all disabled people, so don't worry about being perfect, but by thinking about this over time can help be more intentional in how we describe negative things.
 
@@ -32,4 +32,4 @@ Not all these words are offensive to all disabled people, so don't worry about b
 | "I'm so OCD" | I'm fixated on [thing], I'm particular about [thing] | OCD is a serious mental health condition and should not be trivialised. |
 
 Some of these words may be used by disabled people which is an example of them reclaiming slurs, in a similar way that 'queer' has been reclaimed by the LGBT+ community.
-For example,'Crip' is used amongst many disabled people. If you are not from these communities then avoid them even if they're used by the person themselves.
+For example, 'Crip' is used amongst many disabled people. If you are not from these communities then avoid them even if they're used by the person themselves.
