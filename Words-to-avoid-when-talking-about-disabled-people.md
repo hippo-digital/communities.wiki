@@ -12,11 +12,12 @@ There is no right way for people to identify with their disability or impairment
 
 | Dont say | Try instead | Why? |
 | - | - | - |
-| Cripple / Crippled | Motor impaired person or more specific | Slur |
-| The disabled | Disabled people or people with disabilities | This phrasing others disabled people |
-| Retarded | Intellectually disabled person or person with a learning disability | Slur |
+| Cripple / Crippled | Motor impaired person or more specific | It has become a slur |
+| The disabled | Disabled people or people with disabilities | This phrasing others disabled people, when we are in the room! |
+| Retarded | Intellectually disabled person or person with a learning disability | It has become a slur |
 | Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
-| Spaz / Spastic | Cerebral palsy or more specific | Slur |
+| Spaz / Spastic | Person with cerebral palsy or more specific | It has become a slur |
+| Aspergers | (Low support needs) Autistic person | Aspergers has controversial roots and creates a hierarchy of 'good' and 'bad' autistic people. |
 
 ## Words to avoid in everyday language
 
@@ -29,8 +30,6 @@ Not all these words are offensive to all disabled people, so don't worry about b
 | Insane, Mad, Mental | Wild | Mental illness is not a moral failing and you can be mentally ill and not a bad person |
 | Stupid, Idiot | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point. |
 | "I'm so OCD" | I'm fixated on [thing], I'm particular about [thing] | OCD is a serious mental health condition and should not be trivialised. |
-| Triggered | [Something here] | Triggers are related to serious mental health conditions. |
-
 
 Some of these words may be used by disabled people which is an example of them reclaiming slurs, in a similar way that 'queer' has been reclaimed by the LGBT+ community.
 For example,'Crip' is used amongst many disabled people. If you are not from these communities then avoid them even if they're used by the person themselves.
