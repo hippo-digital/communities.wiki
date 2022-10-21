@@ -17,7 +17,7 @@ There is no right way for people to identify with their disability or impairment
 | Retarded | Intellectually disabled person or person with a learning disability | It has become a slur |
 | Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
 | Spaz / Spastic | Person with cerebral palsy or more specific | It has become a slur |
-| Aspergers | (Low support needs) Autistic person | Aspergers has controversial roots and creates a hierarchy of 'good' and 'bad' autistic people. |
+| Aspergers | Autistic person | Aspergers has controversial roots and creates a hierarchy of 'good' and 'bad' autistic people. |
 
 ## Words to avoid in everyday language
 
