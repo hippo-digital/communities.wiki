@@ -26,7 +26,7 @@ Not all these words are offensive to all disabled people, so don't worry about b
 
 | Instead of saying | Try instead | Why? |
 | - | - | - |
-| Insane, Mad, Mental | Wild | Mental illness is not a moral failing and you can be mental and not a bad person |
+| Insane, Mad, Mental | Wild | Mental illness is not a moral failing and you can be mentally ill and not a bad person |
 | Stupid, Idiot | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point |
 | OCD | I'm fixated on X | OCD is a serious mental health condition |
 | Triggered | [Something here] | Triggers are related to serious mental health conditions |
