@@ -10,4 +10,4 @@ Try: https://github.com/hippo-digital/communities/wiki/How-to-add-your-community
 
 -->
 
-<!--- (_communities.html) --->
+{% include "_communities.html" %}
