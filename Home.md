@@ -14,7 +14,7 @@ Try: https://github.com/hippo-digital/communities/wiki/How-to-add-your-community
 
 Issue tracked here: https://github.com/11ty/eleventy/issues/2610
 
-::include("_communities.html")
+::include(_communities.html)
 
 [How to add your community](./How-to-add-your-community)
 
