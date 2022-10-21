@@ -25,7 +25,7 @@ When using words to criticise something try to aim to be specifics and avoid gen
 | Instead of saying | Try instead | Why? |
 | - | - | - |
 | Insane, Mad, Mental | Wild | Mental illness is not a moral failing and you can be mental and not a bad person |
-| Stupid | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point |
+| Stupid, Idiot | Nonsense, Ignorant | Insults around intelligence are often used when we could argue against a specific point |
 | OCD | I'm fixated on X | OCD is a serious mental health condition |
 | Triggered | [Something here] | Triggers are related to serious mental health conditions |
 
