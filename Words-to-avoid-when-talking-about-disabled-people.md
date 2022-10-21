@@ -32,5 +32,8 @@ Not all these words are offensive to all disabled people, so don't worry about b
 | Lame | Boring, Sad | Avoid conflating motor impairments with something bad. |
 | "I'm so OCD" | I'm fixated on [thing], I'm particular about [thing] | OCD is a serious mental health condition and should not be trivialised. |
 
-Some of these words may be used by disabled people which is an example of them reclaiming slurs, in a similar way that 'queer' has been reclaimed by the LGBT+ community.
+## Disabled community reclaiming words
+
+Some of these words may be used by disabled people which is an example of them reclaiming power, in a similar way that 'queer' has been reclaimed by the LGBT+ community.
+
 For example, 'Crip' is used amongst many disabled people. If you are not from these communities then avoid them even if they're used by the person themselves.
