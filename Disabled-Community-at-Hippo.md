@@ -19,6 +19,7 @@ To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com
 ## Resources
 
 - [How to refer to the Disabled community at Hippo](./How-to-refer-to-the-Disabled-community-at-Hippo)
+- [Words to avoid when talking about disabled people](./Words-to-avoid-when-talking-about-disabled-people)
 - [Disabled community at Hippo trello board](https://trello.com/invite/b/LwzRvqtF/9fdcb9565845410bede83476d0047f8b/disabled-commmunity-at-hippo)
 - [Google Slides plug for the community](https://docs.google.com/presentation/d/1LEYqIhcO-W7QiT68O4B5j4v2KcUvEDVH6OSiOE4QOqc)
 
@@ -26,7 +27,6 @@ To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com
 We'll share anything we need help actioning when they come up.
 
 Learn more about Disability and the Disabled community:
-- [How to talk about Disabled people](https://www.scope.org.uk/campaigns/end-the-awkward)
 - [How many Disabled people are there?](https://www.scope.org.uk/media/disability-facts-figures)
 - [What rights do Disabled People have?](https://www.gov.uk/rights-disabled-person)
 - [Timeline of UK Disabled Peoples organising](https://www.inclusionlondon.org.uk/campaigns-and-policy/comment-and-media/celebrating-our-history/)
