@@ -10,12 +10,8 @@ Try: https://github.com/hippo-digital/communities/wiki/How-to-add-your-community
 
 -->
 
-<!--
-
 ## Communities
 
 ::include[_communities.html]
 
 [How to add your community](./How-to-add-your-community)
-
--->
