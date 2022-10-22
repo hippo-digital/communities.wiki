@@ -65,7 +65,7 @@ X^2^
 
 ::include[_Sidebar.md]
 
-::include[kitchen-sink.md]
+::include[_kitchen-sink.md]
 
 :undefinedTextDirective[undefinedTextDirective]
 
