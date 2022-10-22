@@ -63,6 +63,10 @@ X^2^
 
 ::include[_does-not-exist.html]
 
+::include[_Sidebar.md]
+
+::include[_test.md]
+
 :undefinedTextDirective[undefinedTextDirective]
 
 ::undefinedLeafDirective[undefinedLeafDirective]
