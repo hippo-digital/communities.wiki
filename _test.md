@@ -63,12 +63,12 @@ X^2^
 
 ::include[_does-not-exist.html]
 
-:undefinedTextDirective[thing]
+:undefinedTextDirective[undefinedTextDirective]
 
-::undefinedLeafDirective[thing]
+::undefinedLeafDirective[undefinedLeafDirective]
 
-:::undefinedContainerDirective[thing]
-content
+:::undefinedContainerDirective[undefinedContainerDirective]
+undefinedContainerDirectiveContent
 :::
 
 
