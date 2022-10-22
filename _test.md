@@ -65,21 +65,27 @@ X^2^
 
 ## Error messages for directives
 
+### Empty include
+
 ::include
 
-## Include something that does not exist
+### Include something that does not exist
 
 ::include[_does-not-exist.html]
 
-## Include itself
+### Include something that doesnt begin with an underscore
+
+::include[layout.html]
+
+### Include itself
 
 ::include[_test.md]
 
-## Include sidebar
+### Include sidebar
 
 ::include[_Sidebar.md]
 
-## Undefined directives
+### Undefined directives
 
 :undefinedTextDirective[undefinedTextDirective]
 
