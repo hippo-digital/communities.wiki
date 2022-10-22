@@ -1,12 +1,18 @@
 # Heading Level 1
+
 ## Heading level 2
+
 ### Heading level 3
+
 #### Heading level 4
+
 ##### Heading level 5
+
 ###### Heading level 6
+
 **bold text**
 
-*italicized text*
+_italicized text_
 
 > blockquote
 
@@ -30,10 +36,10 @@
 
 ![Picture of a kitten](https://placekitten.com/300/300)
 
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text | 
+| Syntax    | Description |
+| --------- | ----------- |
+| Header    | Title       |
+| Paragraph | Text        |
 
 ```json
 {
@@ -41,7 +47,7 @@
   "lastName": "Smith",
   "age": 25
 }
-``` 
+```
 
 Here's a sentence with a footnote. [^1]
 
@@ -49,23 +55,31 @@ Here's a sentence with a footnote. [^1]
 
 - [x] Write the press release
 - [ ] Update the website
-- [ ] Contact the media 
+- [ ] Contact the media
 
-That is so funny! :joy: 
-  
-H~2~O 
-   
-X^2^ 
+That is so funny! :joy:
+
+H~2~O
+
+X^2^
 
 ## Error messages for directives
 
 ::include
 
+## Include something that does not exist
+
 ::include[_does-not-exist.html]
+
+## Include itself
+
+::include[_test.md]
+
+## Include sidebar
 
 ::include[_Sidebar.md]
 
-::include[_kitchen-sink.md]
+## Undefined directives
 
 :undefinedTextDirective[undefinedTextDirective]
 
@@ -75,11 +89,12 @@ X^2^
 undefinedContainerDirectiveContent
 :::
 
+## GitHub references
+
 @NickColley
 
 #7
 
-
-[^1]: This is the footnote. 
+[^1]: This is the footnote.
 
 From: https://www.markdownguide.org/cheat-sheet/
