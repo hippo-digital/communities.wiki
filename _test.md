@@ -57,6 +57,21 @@ H~2~O
    
 X^2^ 
 
+## Error messages for directives
+
+::include
+
+::include[_does-not-exist.html]
+
+:undefinedTextDirective[thing]
+
+::undefinedLeafDirective[thing]
+
+:::undefinedContainerDirective[thing]
+content
+:::
+
+
 [^1]: This is the footnote. 
 
 From: https://www.markdownguide.org/cheat-sheet/
