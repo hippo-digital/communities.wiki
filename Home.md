@@ -1,5 +1,5 @@
 <!---
-layout: home.html
+isHome: true
 --->
 You can join different communities at Hippo and meet other people like you.
 
