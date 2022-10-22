@@ -1,8 +1,8 @@
 <!---
-isHome: true
+layout: layout.html
+permalink: index.html
 --->
 You can join different communities at Hippo and meet other people like you.
-
 
 ## Communities
 
