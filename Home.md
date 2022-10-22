@@ -1,6 +1,6 @@
 <!---
 layout: layout.html
-permalink: index.html
+permalink: /
 --->
 You can join different communities at Hippo and meet other people like you.
 
