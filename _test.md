@@ -42,7 +42,7 @@ _italicized text_
 
 ## Intentionally blank alt text kitten
 
-![ ](https://placekitten.com/302/302)
+![---](https://placekitten.com/302/302)
 
 | Syntax    | Description |
 | --------- | ----------- |
