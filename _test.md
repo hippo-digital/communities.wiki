@@ -36,6 +36,10 @@ _italicized text_
 
 ![Picture of a kitten](https://placekitten.com/300/300)
 
+## No alt text kitten
+
+![](https://placekitten.com/301/301)
+
 | Syntax    | Description |
 | --------- | ----------- |
 | Header    | Title       |
