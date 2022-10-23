@@ -40,6 +40,10 @@ _italicized text_
 
 ![](https://placekitten.com/301/301)
 
+## Intentionally blank alt text kitten
+
+![ ](https://placekitten.com/302/302)
+
 | Syntax    | Description |
 | --------- | ----------- |
 | Header    | Title       |
