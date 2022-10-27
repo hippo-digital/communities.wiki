@@ -25,7 +25,7 @@ There is no right way for people to identify with their disability or impairment
 
 ## In everyday language
 
-Not all disabled people find these words offensive, so don't worry about being perfect, instead focus on improving over time.
+Not all disabled people find these words offensive, it is okay to make mistakes, focus on speaking with more intention and improving over time.
 
 Avoid words that reference disabled people when it is unrelated to your point.
 
