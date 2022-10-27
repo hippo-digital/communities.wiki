@@ -38,8 +38,8 @@ If a member asks for advice, encourage them to seek guidance from a health care 
 Do not push diagnosis or particular treatment on another member.
 
 ### Why?
-- We are not doctors, we know what works for ourselves.
-- Members could be harmed following medical advice without their doctor.
+- we are not doctors, we only know what works for ourselves.
+- members could be harmed following medical advice without their doctor.
 
 ## What happens a member does not not follow these rules?
 
