@@ -27,7 +27,7 @@ Private information includes:
 
 Consent is not needed when someone has expressed that their life is in immediate danger.
 
-> As a community we prioritise privacy it cannot be guaranteed so use your personal judgement on what to share.
+We prioritise privacy but it cannot be guaranteed so use your personal judgement on what to share.
 
 ### Why?
 To help build a safe and welcoming environment where people can talk openly.
