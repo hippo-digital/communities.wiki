@@ -12,12 +12,16 @@ There is no right way for people to identify with their disability or impairment
 
 | Dont say | Try instead | Why? |
 | - | - | - |
-| Cripple / Crippled | Motor impaired person or more specific | It has become a slur |
-| The disabled | Disabled people or people with disabilities | This phrasing others disabled people, when we are in the room! |
-| Retarded | Intellectually disabled person or person with a learning disability | It has become a slur |
-| Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
-| Spaz / Spastic | Person with cerebral palsy or more specific | It has become a slur |
+| Able-bodied | Non-disabled | Implies disabled people are only limited by their bodies and not society |
 | Aspergers | Autistic person | Aspergers has controversial roots and creates a hierarchy of 'good' and 'bad' autistic people. |
+| Cripple / Crippled | Motor impaired person or more specific | It has become a slur |
+| Differently-abled | Disabled person | It's okay to say disabled |
+| Midget | Dwarf, Little person, Person of short stature | [It has become a slur](https://www.lpaonline.org/the-m-word) |
+| Retarded | Intellectually disabled person or person with a learning disability | It has become a slur |
+| Spaz / Spastic | Person with cerebral palsy or more specific | It has become a slur |
+| Special needs | Disabled person or more specific | Disabled people's needs are human needs not special needs |
+| The disabled | Disabled people or people with disabilities | This phrasing others disabled people, when we are in the room! |
+| Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
 
 ## In everyday language
 
