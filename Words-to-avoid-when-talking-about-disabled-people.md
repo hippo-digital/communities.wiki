@@ -19,7 +19,7 @@ There is no right way for people to identify with their disability or impairment
 | Midget | Dwarf, Little person, Person of short stature | [It has become a slur](https://www.lpaonline.org/the-m-word) |
 | Retarded | Intellectually disabled person or person with a learning disability | It has become a slur |
 | Spaz / Spastic | Person with cerebral palsy or more specific | It has become a slur |
-| Special needs | Disabled person or more specific | Disabled people's needs are human needs not special needs |
+| Special needs | Disabled person or more specific<br><br>Use 'access needs' when talking about reasonable adjustments | Disabled people's needs are human needs not special needs |
 | The disabled | Disabled people or people with disabilities | This phrasing others disabled people, when we are in the room! |
 | Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
 
