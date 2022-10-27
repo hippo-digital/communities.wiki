@@ -1,0 +1,49 @@
+<!---
+parentPage: Disabled-Community-at-Hippo
+--->
+
+<!--
+Only add rules that people MUST do to ensure a safe environment.
+Anything else should be in the high level community principles.
+-->
+
+Community rules you must follow:
+
+- [Do not share private information without consent](#Do-not-share-private-information-without-consent)
+- [Do not give medical advice](#Do-not-give-medical-advice)
+
+[What happens a member does not not follow these rules?](#What-happens-if-a-member-does-not-follow-these-rules)
+
+## Do not share private information without consent
+You must have consent from all involved members before sharing any private information from a private community space.
+
+Private community spaces include:
+- #disabled-hippos Slack channel
+- personal conversations between members
+
+Private information includes:
+- discussion in private community spaces
+- who is a member of the private community
+
+Consent is not needed when someone has expressed that their life is in immediate danger.
+
+> As a community we prioritise privacy it cannot be guaranteed so use your personal judgement on what to share.
+
+### Why?
+To help build a safe and welcoming environment where people can talk openly.
+
+## Do not give medical advice
+If a member asks for advice, encourage them to seek guidance from a health care professional before sharing any personal experience.
+
+Do not push diagnosis or particular treatment on another member.
+
+### Why?
+- We are not doctors, we know what works for ourselves.
+- Members could be harmed following medical advice without their doctor.
+
+## What happens a member does not not follow these rules?
+
+1. If appropriate, remind them of the rules and ask them to stop.
+2. If the issue persists or is severe, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
+
+The member not following the community rules will be removed from private spaces until the issue can be resolved.
