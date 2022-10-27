@@ -7,7 +7,7 @@ Only add rules that people MUST do to ensure a safe environment.
 Anything else should be in the high level community principles.
 -->
 
-Community rules you must follow:
+By joining the Disabled Community at Hippo you agree to follow the Community rules:
 
 - [Do not share private information without consent](#do-not-share-private-information-without-consent)
 - [Do not give medical advice](#do-not-give-medical-advice)
