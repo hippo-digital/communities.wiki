@@ -9,8 +9,8 @@ Anything else should be in the high level community principles.
 
 Community rules you must follow:
 
-- [Do not share private information without consent](#Do-not-share-private-information-without-consent)
-- [Do not give medical advice](#Do-not-give-medical-advice)
+- [Do not share private information without consent](#do-not-share-private-information-without-consent)
+- [Do not give medical advice](#do-not-give-medical-advice)
 
 [What happens a member does not not follow these rules?](#What-happens-if-a-member-does-not-follow-these-rules)
 
