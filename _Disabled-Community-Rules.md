@@ -12,7 +12,7 @@ By joining the Disabled Community at Hippo you agree to follow the Community rul
 - [Do not share private information without consent](#do-not-share-private-information-without-consent)
 - [Do not give medical advice](#do-not-give-medical-advice)
 
-[What happens a member does not not follow these rules?](#What-happens-if-a-member-does-not-follow-these-rules)
+[What happens if a member does not not follow these rules?](#What-happens-if-a-member-does-not-follow-these-rules)
 
 ## Do not share private information without consent
 You must have consent from all involved members before sharing any private information from a private community space.
@@ -41,7 +41,7 @@ Do not push diagnosis or particular treatment on another member.
 - we are not doctors, we only know what works for ourselves.
 - members could be harmed following medical advice without their doctor.
 
-## What happens a member does not not follow these rules?
+## What happens if a member does not not follow these rules?
 
 1. If appropriate, remind them of the rules and ask them to stop.
 2. If the issue persists or is severe, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
