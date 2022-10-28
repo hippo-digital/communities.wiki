@@ -33,7 +33,7 @@ We prioritise privacy but it cannot be guaranteed so use your personal judgement
 To help build a safe and welcoming environment where people can talk openly.
 
 ## Do not give medical advice
-If a member asks for advice, encourage them to seek guidance from a health care professional before sharing any personal experience.
+If a member asks for medical advice, encourage them to seek guidance from a health care professional before sharing any personal experience.
 
 Do not push diagnosis or particular treatment on another member.
 
@@ -46,4 +46,4 @@ Do not push diagnosis or particular treatment on another member.
 1. If appropriate, remind them of the rules and ask them to stop.
 2. If the issue persists or is severe, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
 
-The member not following the community rules will be removed from private spaces until the issue can be resolved.
+The member not following the community rules will be removed from private community spaces until the issue can be resolved.
