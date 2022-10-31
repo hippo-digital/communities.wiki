@@ -20,7 +20,7 @@ There is no right way for people to identify with their disability or impairment
 | Retarded | Intellectually disabled person or person with a learning disability | It has become a slur |
 | Spaz / Spastic | Person with cerebral palsy or more specific | It has become a slur |
 | Special needs | Disabled person or more specific &mdash; Use 'access needs' when talking about reasonable adjustments | Disabled people's needs are human needs not special needs |
-| The disabled | Disabled people or people with disabilities | Makes disabled people feel like they're outside the conversation |
+| The disabled | Disabled people or people with disabilities | Makes disabled people feel like they're outside a conversation about them |
 | Wheelchair / Wheelchair bound | Wheelchair user | People are not wheelchairs, they use wheelchairs |
 
 ## In everyday language
