@@ -16,7 +16,9 @@ This community is new so things may change. We would love your input! Our curren
 7. share our experience, knowledge and hopes outside the community to Hippo more widely
 
 ## How to join
-You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA). We have a call on the first Tuesday of each month. Details about how to join are pinned in the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
+You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
+
+We have a call on the first Tuesday of each month. Details about how to join are pinned in the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
 
 ## I'm an ally, how can I help?
 An ally is a person who confronts heterosexism, sexism, homophobia, biphobia, transphobia and heterosexual privilege in themselves and others out of concern for the well-being of LGBTQ+ people. As an ally, you can:
