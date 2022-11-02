@@ -17,7 +17,7 @@ We have a private Slack channel so people can feel comfortable sharing their exp
 
 To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
 
-You will be asked to read and agree to the [community rules](https://github.com/hippo-digital/communities/wiki/Disabled-Community-Rules).
+You will be asked to read and agree to the [community rules](./Disabled-Community-Rules).
 
 ## Resources
 
