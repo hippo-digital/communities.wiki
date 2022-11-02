@@ -14,7 +14,10 @@ We focus on life experience, no diagnosis needed.
 ## How to join
 We have a private Slack channel so people can feel comfortable sharing their experiences and as a group we do not share people's identities or experiences wider without consent.
 
+
 To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
+
+You will be asked to read and agree to the [community rules](https://github.com/hippo-digital/communities/wiki/Disabled-Community-Rules).
 
 ## Resources
 
