@@ -28,6 +28,8 @@ _italicized text_
 
 ---
 
+[Link referencing this page](./_test)
+
 [Internal link](./)
 
 [External link](https://www.google.com)
