@@ -34,7 +34,7 @@ be open, honest and apologise if you make a mistake such as using someone’s wr
 * highlight where Hippo Digital policies, documentation and procedure need amending to support LGBTQ+ colleagues
 * offer your advice and time to LGBTQ+ colleagues when they need support around their sexuality and gender identity
 * ensure your preferred pronouns are included in your Slack profile and email signature. For example: “My preferred pronouns are: they/them/theirs | [Why have I included this?](https://medium.com/gender-inclusivit/why-i-put-pronouns-on-my-email-signature-and-linkedin-profile-and-you-should-too-d3dc942c8743)”
-* actively seek out ways to further your education and understanding of the LGBTQ+ community and the challenges they may face. Stonewall’s [allyship page](https://www.stonewall.org.uk/about-us/news/come-out-lgbt-becoming-active-lgbt-ally) and their [Coming Out for LGBT page](https://www.stonewall.org.uk/campaign-with-us) are good places to start
+* actively seek out ways to further your education and understanding of the LGBTQ+ community and the challenges they may face. Stonewall’s [allyship page](https://www.stonewall.org.uk/resource-topic/allies) and their [Coming Out for LGBT page](https://www.stonewall.org.uk/about-us/news/come-out-lgbt-becoming-active-lgbt-ally) are good places to start
 
 ## Key dates
 Our [key dates page](./Key-Pride-dates) contains information about:
