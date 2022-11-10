@@ -6,15 +6,6 @@ image: "../assets/communities/pride-flag.svg"
 --->
 A space for LGBTQ+ Hippos and allies.
 
-This community is new so things may change. We would love your input! Our current priorities are:
-1. set ground rules
-2. support an HR policy review (policies, training and documentation to ensure LGBTQ+ inclusivity)
-3. add the pride Slack channel to onboarding slides/materials
-4. talk to the Hippo board about getting LGBTQ+ input on Hippo business direction
-5. look into queer networks to join
-6. creating a supportive and safe space for LGBTQ+ people
-7. share our experience, knowledge and hopes outside the community to Hippo more widely
-
 ## How to join
 You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
 
