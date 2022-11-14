@@ -33,5 +33,6 @@ Our [key dates page](./Key-Pride-dates) contains information about:
 * noteworthy and historic LGBTQ+ dates
 
 ## Resources
+* [Transgender awareness week organisations and resources](https://www.creativesupport.co.uk/transgender-awareness-week-orgs-and-resources/)
 * [Stonewall's 2022 Rainbow Britain report](https://www.stonewall.org.uk/resources/rainbow-britain-report-2022) gives an insight into how attitudes are changing in the UK towards LGBTQ+ people
 * [Out, a podcast from comedian Suzi Ruffell](https://open.spotify.com/show/59CAdP9j40RvHe5pqf0f0C?si=e64fc2279399450a) including interviews/chats with LGBTQ+ people
