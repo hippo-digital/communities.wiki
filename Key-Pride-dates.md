@@ -11,5 +11,6 @@ Key dates include pride celebrations and protests in addition to noteworthy and 
 * [Coventry Pride](https://coventrypride.org.uk/): public meeting 1st November 2022
 
 ## Noteworthy and historic LGBTQ+ dates
+* [Transgender Day of Remembrance](https://www.glaad.org/tdor): 20 November
 * [International Pronouns Day](https://pronounsday.org/): 19th October 2022 (yearly on the 3rd Wednesday of October)
 * [National Coming Out Day](https://en.wikipedia.org/wiki/National_Coming_Out_Day): 11th October
