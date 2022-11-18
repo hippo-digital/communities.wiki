@@ -1,5 +1,5 @@
 <!---
-parentPage: Disabled-Community-at-Hippo
+parent: Disabled-Community-at-Hippo
 --->
 
 <!--
