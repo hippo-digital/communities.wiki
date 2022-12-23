@@ -2,8 +2,6 @@
 parent: Key-Pride-Dates
 --->
 
-# World AIDS Day
-
 ![World AIDS Day poster showing a person called Ant, who has been living with HIV for 15 years. wearing a pink tshirt with a red ribbon on it. Beside them is the text "I Rock the ribbon to commemorate, to celebrate and to show there's more to do"](https://www.worldaidsday.org/wp-content/uploads/2022/09/Rock-the-Ribbon-Ant-Facebook.jpg)
 
 ## What is it?
