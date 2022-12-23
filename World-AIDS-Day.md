@@ -1,5 +1,5 @@
 <!---
-parent: Key pride dates
+parent: Key-Pride-Dates
 --->
 
 # World AIDS Day
