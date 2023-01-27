@@ -1,1 +1,1 @@
-[Accessibility statement](./accessibility)
+[Accessibility statement](./Accessibility/)
