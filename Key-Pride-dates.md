@@ -52,4 +52,4 @@ This is a selection of LGBTQ+ noteworthy dates. The [list of LGBT awareness peri
 
 ### December
 * [World AIDS Day](./World-AIDS-Day): 1 December
-* [Pansexual Pride Day](https://www.thehomoculture.com/2022/12/06/pansexual-pride-day-2022/): 8 December
+* [Pansexual Pride Day](https://heckinunicorn.com/blogs/heckin-unicorn-blog/when-is-pansexual-pride-day-2023): 8 December
