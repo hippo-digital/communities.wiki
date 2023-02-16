@@ -1,4 +1,4 @@
-You can join different communities at Hippo and meet other people like you.
+Join different communities at Hippo and meet other people like you.
 
 ## Communities
 
