@@ -20,6 +20,7 @@ You can join by ...
 | Option | What | Default |
 | ------ | ---- | ------- |
 | label | Short hand name | Page title |
+| description | Explains who the community is for | No description |
 | backgroundColor | Background colour | Link color or Blue |
 | color | Text colour | White |
 | image | Background image | No image |
