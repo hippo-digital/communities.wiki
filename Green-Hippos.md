@@ -1,6 +1,6 @@
 <!---
 tags: community
-description: We started "Green Hippos" with the aim of building a community that will encourage Hippo to become more sustainable.
+description: Building community to encourage Hippo to become more sustainable.
 backgroundColor: "#00703c"
 color: "white"
 --->
