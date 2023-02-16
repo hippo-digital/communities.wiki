@@ -1,5 +1,6 @@
 <!---
 tags: community
+description: A space for LGBTQ+ Hippos and allies.
 backgroundColor: "black"
 color: "white"
 image: "../assets/communities/pride-flag.svg"
