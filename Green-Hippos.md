@@ -1,7 +1,8 @@
 <!---
 tags: community
 description: Building community to encourage Hippo to become more sustainable.
-backgroundColor: "#00703c"
+backgroundColor: "#005e5d"
+image: "../assets/communities/green-hippos.svg"
 color: "white"
 --->
 ### First of all, welcome to Green Hippos!
