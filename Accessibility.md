@@ -1,3 +1,5 @@
+This statement is for the Communities website ([communities.hippodigital.co.uk](https://communities.hippodigital.co.uk)) and does not apply to the main website ([hippodigital.co.uk](https://hippodigital.co.uk)).
+
 ## Known access barriers
 There are no known access barriers
 
