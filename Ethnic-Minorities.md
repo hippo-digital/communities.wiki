@@ -1,6 +1,7 @@
 <!---
 tags: community
 description: A space for Hippos who identify as an ethnic minority.
+backgroundColor: #0c2340
 --->
 
 A space for Hippos who identify as an ethnic minority.
