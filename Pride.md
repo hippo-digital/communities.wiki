@@ -8,7 +8,9 @@ image: "../assets/communities/pride-flag.svg"
 A space for LGBTQ+ Hippos and allies.
 
 ## How to join
-You can join the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
+You can:
+* join the public LGBTQ+ and allies [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA)
+* [email Henry Cookson](mailto:henry.cookson@hippodigital.co.uk) to be added to the private channel for LGBTQ+ people
 
 We have a call on the first Tuesday of each month. Details about how to join are pinned in the [#pride channel on Slack](https://hippo-digital.slack.com/archives/C03PPATBYNA).
 
