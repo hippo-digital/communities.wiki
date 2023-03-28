@@ -1,6 +1,5 @@
 <!---
 tags: community
-label: Disabled Community
 description: |
     Space for disabled Hippos to support each other and chat.
     Includes people who are chronically ill, disabled, D/deaf, neurodivergent or have a mental health condition.
