@@ -1,1 +1,1 @@
-This page has moved to [./Disabled-Community].
+This page has moved to [/Disabled-Community](./Disabled-Community).
