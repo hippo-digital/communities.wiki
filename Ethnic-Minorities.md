@@ -3,6 +3,7 @@ tags: community
 description: A space for Hippos who identify as an ethnic minority.
 backgroundColor: "#0C2340"
 --->
+
 ## Welcome to the Ethnic Minorities Group! 
 
 We are a group if Hippos who identify as an ethnic minority, whether that is due to Religious Beliefs, Cultural or due to our Ethnicity or something else entirely. 
