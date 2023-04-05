@@ -11,10 +11,12 @@ Space for disabled Hippos to support each other and chat.
 
 Includes people who are chronically ill, disabled, D/deaf, neurodivergent or have a mental health condition.
 
-We focus on life experience, no diagnosis needed.
+We focus on life experience, no diagnosis needed
 
 ## How to join
 We have a private Slack channel so people can feel comfortable sharing their experiences and as a group we do not share people's identities or experiences wider without consent.
+
+We currently have over 30 people in the group.
 
 To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
 
