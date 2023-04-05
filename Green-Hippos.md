@@ -22,7 +22,7 @@ We sometimes call ourselves Grippos (Green Hippos), but that is not mandatory.
 ## The community is here to:
 
 * Educate, grow awareness and promote sustainable practices
-* Support Hippos goal to be a Net Zero business by 2025
+* Support Hippos goal to be a [Net Zero business by 2025](https://hippodigital.co.uk/carbon-reduction-plan/)
 * Consider the impact of Hippo and ourselves on the environment
 * Encourage Hippos to live a greener lifestyle
 * Support those making changes
