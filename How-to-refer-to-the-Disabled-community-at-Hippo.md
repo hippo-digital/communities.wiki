@@ -1,5 +1,5 @@
 <!---
-parent: Disabled-Community-at-Hippo
+parent: Disabled-Community
 --->
 ## When talking about one member
 
