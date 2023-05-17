@@ -1,5 +1,5 @@
 <!---
-parent: Disabled-Community-at-Hippo
+parent: Disabled-Community
 --->
 
 When talking about an individual, ask them "How do you refer to your disability or impairment?".
