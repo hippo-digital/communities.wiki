@@ -1,0 +1,7 @@
+1. Ask the person to review and agree to the [community rules](./Disabled-Community-Rules)
+
+If they don't agree or prefer not to join consider point them towards the [#inclusive-design Slack channel](https://hippo-digital.slack.com/archives/C01J9S6E2Q2).
+
+2. When they agree, invite them to the:
+- [#disabled-hippos Slack channel](https://hippo-digital.slack.com/archives/C03SHCHFU1W).
+- [Disabled Hippos Google Group](https://groups.google.com/a/hippodigital.co.uk/g/disabled-hippos) - mainly used for organising meetings easier
