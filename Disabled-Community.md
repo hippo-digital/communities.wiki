@@ -39,3 +39,9 @@ Learn more about Disability and the Disabled community:
 - [What rights do Disabled People have?](https://www.gov.uk/rights-disabled-person)
 - [Timeline of UK Disabled Peoples organising](https://www.inclusionlondon.org.uk/campaigns-and-policy/comment-and-media/celebrating-our-history/)
 - [Understanding the Social Model of Disability](https://www.scope.org.uk/about-us/social-model-of-disability)
+
+## Community process
+
+### Leads
+
+- [What to do when someone asks to join](./What-to-do-when-someone-asks-to-join)
