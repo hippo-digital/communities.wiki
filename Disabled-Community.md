@@ -26,7 +26,7 @@ Not joined Hippo but want to talk to disabled community members? You can email [
 
 ## Resources
 
-- [Mental Health & wellbeing support
+- [Mental Health & Wellbeing support
 ](https://hippodigital.bamboohr.com/files/index.php?id=1066)
 - [How to refer to the Disabled community at Hippo](./How-to-refer-to-the-Disabled-community-at-Hippo)
 - [Words to avoid when talking about disabled people](./Words-to-avoid-when-talking-about-disabled-people)
