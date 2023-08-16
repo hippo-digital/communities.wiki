@@ -18,7 +18,7 @@ We have a private Slack channel so people can feel comfortable sharing their exp
 
 We currently have over 30 people in the group.
 
-To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Simon Hurst](https://hippo-digital.slack.com/team/U03TMLH2CHY).
+To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Sophie Strong](https://hippo-digital.slack.com/team/U0397PJHKE0).
 
 You will be asked to read and agree to the [community rules](./Disabled-Community-Rules).
 
