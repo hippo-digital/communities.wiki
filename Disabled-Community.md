@@ -18,11 +18,11 @@ We have a private Slack channel so people can feel comfortable sharing their exp
 
 We currently have over 30 people in the group.
 
-To join the Slack channel, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Sophie Strong](https://hippo-digital.slack.com/team/U0397PJHKE0).
+To join the Slack channel, message [Sophie Strong](https://hippo-digital.slack.com/team/U0397PJHKE0) or [Dani Massarano](https://hippo-digital.slack.com/team/U05D5CPSGSZ)
 
 You will be asked to read and agree to the [community rules](./Disabled-Community-Rules).
 
-Not joined Hippo but want to talk to disabled community members? You can email [Nick Colley](mailto:nick.colley@hippodigital.co.uk).
+Not joined Hippo but want to talk to disabled community members? You can email Sophie Strong sophie.strong@hippodigital.co.uk
 
 ## Resources
 
