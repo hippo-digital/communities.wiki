@@ -18,7 +18,7 @@ It's every's responsibility to advocate for gender equity, particularly in indus
 
 # Key Dates
 
-International Women's Day - March 8th. 
+International Women's Day - 8th March
 
 Ada Lovelace Day - Second Tuesday of October
 
