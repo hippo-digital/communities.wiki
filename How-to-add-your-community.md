@@ -1,4 +1,4 @@
-If you need any help you can contact [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) who will set you up a community page on your behalf.
+If you need any help you can contact [Steph Varley](https://hippo-digital.slack.com/team/U05DJ6V16H4) who will set you up a community page on your behalf.
 
 1. [Create a new page](https://github.com/hippo-digital/communities/wiki/_new).
 2. Add the `community` tag to the frontmatter (`<!--- --->`) at the top:
