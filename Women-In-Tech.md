@@ -1,7 +1,7 @@
 <!---
 tags: community
 description: |
-    Spaces for women and non binary folk at Hippo.
+    Spaces for women and non binary folk at Hippo and allies of gender equity in tech.
 backgroundColor: "#484848"
 color: "#e9e9e9"
 --->
