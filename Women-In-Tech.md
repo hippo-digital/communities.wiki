@@ -2,7 +2,6 @@
 tags: community
 description: |
     Spaces for women and non binary folk at Hippo.
-    Includes people who are chronically ill, disabled, D/deaf, neurodivergent or have a mental health condition.
 backgroundColor: "#484848"
 color: "#e9e9e9"
 --->
