@@ -4,6 +4,7 @@ description: |
     Spaces for women and non binary folk at Hippo and allies of gender equity in tech.
 backgroundColor: "#484848"
 color: "#e9e9e9"
+image: "../assets/communities/women-in-tech.svg"
 --->
 Spaces for women and non binary folk at Hippo and allies of gender equity in tech.
 
