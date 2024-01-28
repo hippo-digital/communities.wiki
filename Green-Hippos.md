@@ -43,6 +43,6 @@ Read more about what we want to see from our members in our [community guideline
 * Read our resources, links and further info on sustainable topics in the [Green Hippos google drive](https://drive.google.com/drive/folders/0ABgHe_YDdPAfUk9PVA)
 * Browse the [Trello board](https://trello.com/b/JGonBPEU/green-hippos) and let us know if you’re interested in helping any of our goals
 * Read our [monthly tips](https://docs.google.com/presentation/d/1Wb1M-AtXaYfGVaxo46AsLqZOND4v3U2L9YpSqntXifM/edit?usp=sharing) from previous Hippo newsletters
-* Join our meet ups (usually the **first Wednesday of every month**)
+* Join our meet ups (usually the **last Wednesday of every month**)
 
 If you need to request access to any of our resources, or want to get involved even more, let [Heather Paxton](https://hippo-digital.slack.com/team/U01DM46RZ5K) or [Steve Saunders](https://hippo-digital.slack.com/team/U04NGST4JCW) know!
