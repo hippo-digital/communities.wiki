@@ -10,8 +10,18 @@ Spaces for women and non binary folk at Hippo and allies of gender equity in tec
 
 # How to join
 
-* Searching the Slack channels for [community-women-in-tech](https://hippo-digital.slack.com/archives/C010NN4G8D8)
-* Getting in touch with Steph Varley to access the closed group
+* Searching the Slack channels for [#community-gender-equity](https://hippo-digital.slack.com/archives/C010NN4G8D8)
+* Getting in touch with Karen Craddock, Ellie Bound to access the closed Women in Tech group
+
+# Our Lean in Circle
+
+A space for Women in Tech members to discuss, support, to lead activities - all to support women being successful and satisfied in their tech careers.
+
+You can join the [#lean-in-circle](https://slack.com/archives/C06EQ6YC1L7) channel by messaging Stephanie Vincent 
+
+We meet monthly for 45 minutes on the 1st Tuesday of each month at 1.30pm
+
+If you want to know more about Lean In as a concept you can find on the website https://leanin.org/circles or read the book https://leanin.org/book
 
 # I’m an ally, how can I help?
 
