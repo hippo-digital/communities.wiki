@@ -1,1 +1,1 @@
-[How to add your community](./How-to-add-your-community)
+[How to add a new community](./How-to-add-your-community)
