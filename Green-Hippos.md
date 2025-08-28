@@ -9,7 +9,7 @@ color: "white"
 
 We started "Green Hippos" with the aim of building a community that will encourage Hippo to become more sustainable.
 
-If you have questions about the Green Hippos community or anything on this drive, get in touch with [Heather Paxton](https://hippo-digital.slack.com/team/U01DM46RZ5K) or [Steve Saunders](https://hippo-digital.slack.com/team/U04NGST4JCW).
+If you have questions about the Green Hippos community or anything on page, get in touch with [Heather Paxton](https://hippo-digital.slack.com/team/U01DM46RZ5K) or [Steve Saunders](https://hippo-digital.slack.com/team/U04NGST4JCW).
 
 ## The community is for:
 
@@ -42,7 +42,7 @@ Read more about what we want to see from our members in our [community guideline
 * Have a browse of the [Miro](https://miro.com/app/board/uXjVOUXIUk4=/?share_link_id=923330207754) for information, green news and some workshops we've done
 * Read our resources, links and further info on sustainable topics in the [Green Hippos google drive](https://drive.google.com/drive/folders/0ABgHe_YDdPAfUk9PVA)
 * Browse the [Trello board](https://trello.com/b/JGonBPEU/green-hippos) and let us know if you’re interested in helping any of our goals
-* Read our [monthly tips](https://docs.google.com/presentation/d/1Wb1M-AtXaYfGVaxo46AsLqZOND4v3U2L9YpSqntXifM/edit?usp=sharing) from previous Hippo newsletters
-* Join our meet ups (usually the **last Wednesday of every month**)
+* Read some tips on living more environmentally friendly on our [Hippo wiki](https://wiki.hippodigital.co.uk/working-at-hippo/policies/company/minimising-environmental-impact)
+* Join our meet ups (usually the **last Thursday of every month**)
 
 If you need to request access to any of our resources, or want to get involved even more, let [Heather Paxton](https://hippo-digital.slack.com/team/U01DM46RZ5K) or [Steve Saunders](https://hippo-digital.slack.com/team/U04NGST4JCW) know!
