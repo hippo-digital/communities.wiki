@@ -4,4 +4,4 @@ This statement is for the Communities website ([communities.hippodigital.co.uk](
 There are no known access barriers
 
 ## How to report an issue
-Contact [Nick Colley](mailto://nick.colley@hippodigital.co.uk) or [raise an issue on GitHub](https://github.com/hippo-digital/communities/issues) and any accessibility issues will be fixed.
+Contact [Paul Arnold](mailto://paul.arnold@hippodigital.co.uk) or [raise an issue on GitHub](https://github.com/hippo-digital/communities/issues) and any accessibility issues will be fixed.
