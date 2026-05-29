@@ -44,6 +44,6 @@ Do not push diagnosis or particular treatment on another member.
 ## What happens if a member does not follow the rules?
 
 1. If appropriate, remind them of the rules and ask them to stop.
-2. If the issue persists or is severe, message [Nick Colley](https://hippo-digital.slack.com/team/U03NQ5XSCA0) or [Sophie Strong](https://hippo-digital.slack.com/team/U0397PJHKE0).
+2. If the issue persists or is severe, message [Sophie Strong](https://hippo-digital.slack.com/team/U0397PJHKE0).
 
 The member not following the community rules will be removed from private community spaces until the issue can be resolved.
